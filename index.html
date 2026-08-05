@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luma | Productivity</title>
+<link rel="icon" type="image/svg+xml" href="Untitled.png">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={darkMode:"class"}</script>
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="min-h-screen transition-all duration-500 bg-gradient-to-br from-pink-50 via-orange-50 to-purple-50 dark:bg-gradient-to-br
+dark:from-slate-950 dark:via-purple-950 dark:to-slate-900 text-slate-700 dark:text-white">
+<div class="max-w-5xl mx-auto px-6 py-10">
+
+<!-- الهيدرر -->
+<header class="relative text-center mb-12">
+<button id="themeToggle" class="absolute left-0 top-0 bg-white dark:bg-slate-800 p-3 rounded-2xl shadow transition hover:scale-110">
+<i id="themeIcon" data-lucide="moon"></i>
+</button>
+<div class="w-24 h-24 mx-auto rounded-3xl bg-gradient-to-br from-pink-300 to-purple-300 flex items-center justify-center shadow-lg mb-6">
+<i data-lucide="sparkles" class="text-white w-12"></i>
+</div>
+<h1 class="text-5xl font-bold mb-4 text-slate-800 dark:text-white">
+Luma
+</h1>
+<p class="text-lg text-slate-500 dark:text-slate-300">
+رتّبي يومك، وازدهري بخطوات صغيرة ✨
+</p>
+</header>
+
+<section class="bg-white/80 dark:bg-slate-900/70 backdrop-blur-xl rounded-[2.5rem] shadow-xl border border-white dark:border-slate-700 p-10 space-y-10">
+
+<!-- رسالة الترحيييب -->
+<div class="bg-gradient-to-r from-pink-50 to-purple-50 dark:from-slate-800 dark:to-purple-900 rounded-3xl p-6 flex justify-between items-center">
+<div>
+
+<h2 class="text-2xl font-semibold mb-2">
+صباح الخير 🌸
+</h2>
+
+<p class="text-slate-500 dark:text-slate-300">
+ابدئي يومك بخطوة صغيرة، فالإنجاز الكبير يبدأ دائماً ببداية بسيطة.
+</p>
+</div>
+
+<div class="bg-yellow-100 p-4 rounded-2xl">
+<i data-lucide="sun" class="text-yellow-500"></i>
+</div>
+</div>
+
+<!--  المشااعر -->
+<div>
+<h3 class="text-xl font-semibold mb-5">
+كيف تشعرين اليوم؟ 💗
+</h3>
+
+<div class="bg-white dark:bg-slate-800 rounded-3xl p-6 shadow">
+
+<div class="flex gap-3 flex-wrap">
+
+<button
+class="mood-btn bg-yellow-100 text-black px-5 py-3 rounded-2xl font-medium hover:scale-105 transition shadow-sm"
+data-message="جميل أنك بدأت بطاقة إيجابية، استثمريها في شيء يسعدك ✨">
+😊 سعيدة
+</button>
+
+<button
+class="mood-btn bg-purple-100 text-black px-5 py-3 rounded-2xl font-medium hover:scale-105 transition shadow-sm"
+data-message="الهدوء قوة، خذي يومك خطوة بخطوة وستصلين لما تريدين 🌸">
+🌸 هادئة
+</button>
+
+<button
+class="mood-btn bg-orange-100 text-black px-5 py-3 rounded-2xl font-medium hover:scale-105 transition shadow-sm"
+data-message="لديك طاقة جميلة اليوم، حوليها إلى إنجاز حقيقي 🔥">
+🔥 متحمسة
+</button>
+
+<button
+class="mood-btn bg-green-100 text-black px-5 py-3 rounded-2xl font-medium hover:scale-105 transition shadow-sm"
+data-message="تركيزك اليوم استثمار في نفسك وفي مستقبلك 🌱">
+🌱 مركزة
+</button>
+
+<button
+class="mood-btn bg-blue-100 text-black px-5 py-3 rounded-2xl font-medium hover:scale-105 transition shadow-sm"
+data-message="لا تحتاجين لإنجاز كل شيء الآن، ابدئي بخطوة صغيرة فقط 🤍">
+🥱 لا طاقة
+</button>
+
+<button
+class="mood-btn bg-gray-100 text-black px-5 py-3 rounded-2xl font-medium hover:scale-105 transition shadow-sm"
+data-message="حتى في أيام الكسل، خطوة واحدة صغيرة تعتبر تقدماً 🌱">
+😴 كسلانة
+</button>
+</div>
+
+<div id="moodMessage" class=" hidden mt-6 p-5 rounded-2xl bg-pink-50 dark:bg-purple-900 text-pink-600 dark:text-white text-center font-medium">
+</div>
+</div>
+</div>
+
+<!--  إضافة مهمة جديدةةة-->
+<form id="taskForm" class=" flex flex-col md:flex-row gap-4">
+
+<input type="text" id="taskInput" placeholder="اكتبي مهمتك القادمة..." class="flex-1 rounded-2xl px-6 py-5 bg-white
+dark:bg-slate-800 border border-pink-200 dark:border-slate-700 outline-none focus:ring-2
+focus:ring-pink-300 transition">
+
+<button type="submit" class=" px-8 py-5 rounded-2xl bg-gradient-to-r from-pink-400 to-purple-400 text-white font-semibold hover:scale-105 transition shadow-lg">
+إضافة +
+</button>
+</form>
+
+<!--  نسبة الإنجاااز -->
+<div class=" bg-pink-50 dark:bg-slate-800 rounded-3xl p-6 ">
+
+<div class=" flex justify-between mb-3 ">
+<span>
+نسبة الإنجاز
+</span>
+
+<span id="progressText">0%</span>
+</div>
+
+<div class=" h-4 bg-white dark:bg-slate-700 rounded-full overflow-hidden">
+
+<div id="progressBar" class=" h-full w-0 bg-gradient-to-r from-pink-400 to-purple-400 transition-all duration-500">
+</div>
+</div>
+</div>
+
+<!-- قسم المهااام -->
+<div>
+<h3 class=" text-2xl font-semibold mb-5">
+مهامي 🌷
+<span id="taskCounter">0</span>
+
+</h3>
+<ul id="taskList" class=" space-y-5"></ul>
+
+<div id="emptyMessage" class=" text-center py-10 text-slate-400">
+لا توجد مهام حالياً 🌸
+</div>
+</div>
+</section>
+</div>
+<script src="app.js"></script>
+<script>
+lucide.createIcons();
+</script>
+</body>
+</html>
